@@ -1,0 +1,18 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "physics_engine", "physics_engine\physics_engine.vcxproj", "{11C33425-0715-402C-80CD-B600DA679C64}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{11C33425-0715-402C-80CD-B600DA679C64}.Debug|x64.ActiveCfg = Debug|x64
+		{11C33425-0715-402C-80CD-B600DA679C64}.Debug|x64.Build.0 = Debug|x64
+		{11C33425-0715-402C-80CD-B600DA679C64}.Release|x64.ActiveCfg = Release|x64
+		{11C33425-0715-402C-80CD-B600DA679C64}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal
